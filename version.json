@@ -1,24 +1,24 @@
 {
   "app": "LifeLedger",
   "package": "com.mathivananvs.finflow",
-  "version": "1.7.6",
-  "versionCode": 33,
-  "releasedAt": "2026-12-03T15:28:49.899Z",
-  "notesUrl": "https://github.com/mathivanan1343-beep/lifeledger/releases/tag/v1.7.6",
+  "version": "1.7.7",
+  "versionCode": 34,
+  "releasedAt": "2026-12-07T12:32:13.570Z",
+  "notesUrl": "https://github.com/mathivanan1343-beep/lifeledger/releases/tag/v1.7.7",
   "apks": [
     {
       "file": "Lifeledger_Live.apk",
-      "url": "https://github.com/mathivanan1343-beep/lifeledger/releases/download/v1.7.6/Lifeledger_Live.apk",
-      "bytes": 72242226,
-      "sha256": "1c0527ca5c765d48aed3b57a55a5058fa3a70da51da80df5da152744976600fd",
-      "md5": "affa2070585a0782cafa679e86f65a94"
+      "url": "https://github.com/mathivanan1343-beep/lifeledger/releases/download/v1.7.7/Lifeledger_Live.apk",
+      "bytes": 72246322,
+      "sha256": "04255340a26abb3f95a48f9309595c6183d8a47c1c9248b1f96b823510f73147",
+      "md5": "c025a2eb58b70172b5803dc826783546"
     },
     {
       "file": "Lifeledger_Live_arm64.apk",
-      "url": "https://github.com/mathivanan1343-beep/lifeledger/releases/download/v1.7.6/Lifeledger_Live_arm64.apk",
+      "url": "https://github.com/mathivanan1343-beep/lifeledger/releases/download/v1.7.7/Lifeledger_Live_arm64.apk",
       "bytes": 31209314,
-      "sha256": "f2347835eb0c0db470b36f21aa536876c5e03484ce990a7ef96ade3e0078bc2c",
-      "md5": "c760efb1d8af75da772a8708a279330b"
+      "sha256": "cf29fe0bfccf1ddf8041a5831a677a1249fe9947a62f7228b569bd390d924644",
+      "md5": "b55dc790ae53497ac09b9bcb05164398"
     }
   ]
 }
